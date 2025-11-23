@@ -1,0 +1,8 @@
+class_module: src.solvers.spchar
+class_name: SpcharSolver
+params:
+  model: gpt-3.5-turbo
+  temperature: 0.0
+  max_n: 10
+  special_character: \n
+  stop_sum_score: 1.0

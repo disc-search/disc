@@ -1,0 +1,6 @@
+class_module: src.tasks.apps
+class_name: APPSProblem
+name: apps-intro-test
+params:
+  split: test
+  difficulties: ["introductory"]

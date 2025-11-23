@@ -1,0 +1,6 @@
+class_module: src.tasks.apps
+class_name: APPSProblem
+name: apps-comp-test
+params:
+  split: test
+  difficulties: ["competition"]

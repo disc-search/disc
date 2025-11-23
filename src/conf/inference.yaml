@@ -1,0 +1,14 @@
+defaults:
+  - _self_
+  - solver: dummy  # Default solver
+  - task: apps # Default task
+
+run_name: default_run
+max_problems: -1
+top_k_problems: -1
+
+paths:
+  solution_set_path: data/generated_solutions/${task.name}/${run_name}/solutions.jsonl
+  report_card_path: data/generated_solutions/${task.name}/${run_name}/report_card.log
+  results_path: data/generated_solutions/${task.name}/${run_name}
+  copy_solution_set_path: null

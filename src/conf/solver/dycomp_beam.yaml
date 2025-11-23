@@ -1,0 +1,11 @@
+class_module: src.solvers.dycomp_beam
+class_name: DyCompBeamSolver
+params:
+  model: gpt-4o-mini
+  temperature: 0.2
+  decomp_budget: 30
+  alpha_fraction: 0.15
+  beta_fraction: -1.0
+  stop_sum_score: 1.0
+  split_metric: mean
+  beam_size: 2

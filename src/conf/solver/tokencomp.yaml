@@ -1,0 +1,9 @@
+class_module: src.solvers.tokencomp
+class_name: TokencompSolver
+params:
+  model: gpt-3.5-turbo
+  temperature: 0.0
+  max_n: 10
+  stop_sum_score: 1.0
+  tokenizer_name: gpt-4o-mini
+  tokenizer_type: tiktoken

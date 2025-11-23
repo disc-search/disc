@@ -1,0 +1,7 @@
+class_module: src.tasks.MATH
+class_name: MATHProblem
+name: MATH500
+params:
+  split: test
+  subset: math500
+  orm_model_name: RLHFlow/Llama3.1-8B-ORM-Deepseek-Data

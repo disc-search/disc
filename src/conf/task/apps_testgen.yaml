@@ -1,0 +1,6 @@
+class_module: src.tasks.apps
+class_name: APPSvalidationProblem
+name: apps-testgen
+params:
+  split: test
+  difficulties: ["competition"]

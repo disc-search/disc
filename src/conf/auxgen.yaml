@@ -1,0 +1,14 @@
+defaults:
+  - _self_
+  - task: apps # Default task
+
+run_name: default_run
+max_problems: -1
+top_k_problems: -1
+model: gpt-3.5-turbo
+temperature: 0.0
+
+
+paths:
+  auxgen_path: data/generated_solutions/${task.name}/${run_name}/solutions.jsonl
+  report_card_path: data/generated_solutions/${task.name}/${run_name}/report_card.log

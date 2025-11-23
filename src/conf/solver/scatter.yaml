@@ -1,0 +1,7 @@
+class_module: src.solvers.bon
+class_name: BoNSolver
+params:
+  model: gpt-3.5-turbo
+  temperature: 0.0
+  max_n: 10
+  scatter_preamble_name: math_instruction

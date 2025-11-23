@@ -1,0 +1,7 @@
+class_module: src.tasks.apps
+class_name: APPSvalidationProblem
+name: apps-comp-test-val
+params:
+  split: test
+  difficulties: ["competition"]
+  from_file_path: null

@@ -1,0 +1,10 @@
+class_module: src.solvers.dycomp
+class_name: DyCompSolver
+params:
+  model: gpt-3.5-turbo
+  temperature: 0.0
+  decomp_budget: 30
+  alpha_fraction: 0.25
+  beta_fraction: -1.0
+  stop_sum_score: 1.0
+  split_metric: mean

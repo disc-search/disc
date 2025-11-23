@@ -1,0 +1,10 @@
+class_module: src.solvers.dycomp_mcts
+class_name: DyCompMCTSSolver
+params:
+  model: gpt-4o-mini
+  temperature: 0.0
+  decomp_budget: 30
+  decomp_fraction: 0.20
+  stop_sum_score: 1.0
+  split_metric: mean
+  uct_c: 0.5
