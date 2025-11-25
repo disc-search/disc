@@ -324,12 +324,6 @@ If you use DISC in your research, please cite our NeurIPS 2025 paper:
 
 ---
 
-## License
-
-Specify your license (e.g., Apache-2.0/MIT). Include third-party notices if bundling benchmark assets.
-
----
-
 ## Contact & Acknowledgements
 
 For questions or issues, please open an issue on GitHub or contact the authors.
